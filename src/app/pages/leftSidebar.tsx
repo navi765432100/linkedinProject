@@ -36,23 +36,33 @@ export default function LeftSidebar() {
         </CardContent>
       </Card>
       <Divider />
-      <Card sx={{ mb: 1 }}>
-        <CardContent>
-          <Typography variant="body2" sx={{ fontWeight: 550 }}>
-            Profile viewers:{" "}
-            <Typography
-              component="span"
-              color="info.main"
-              sx={{ fontWeight: 600 }}
-            >
-              256
+      <Card sx={{ mb: 1, borderRadius: 3, boxShadow: "0 0 5px #eee" }}>
+        <CardContent sx={{ py: 1.5 }}>
+          <Box
+            display="flex"
+            justifyContent="space-between"
+            alignItems="center"
+            sx={{ mb: 1 }}
+          >
+            <Typography variant="body2" sx={{ fontWeight: 550, mt: 0.5 }}>
+              Profile viewers
             </Typography>
-          </Typography>
-          <Typography variant="body2" sx={{ fontWeight: 550 }}>
-            Grow your network
+
+            <Typography
+              variant="body2"
+              color="info.main"
+              sx={{ fontWeight: 600, cursor: "pointer" }}
+            >
+              206
+            </Typography>
+          </Box>
+
+          <Typography variant="body2" sx={{ fontWeight: 550, mt: 0.5 }}>
+            View all analytics
           </Typography>
         </CardContent>
       </Card>
+
       <Divider />
       <Card sx={{ mb: 1 }}>
         <CardContent>

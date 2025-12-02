@@ -32,7 +32,15 @@ export default function Header() {
         </Box>
 
         <Box display="flex" alignItems="center" gap={4}>
-          <HomeIcon />
+          <Box
+            sx={{
+              borderBottom: "3px solid #212121",
+              pb: 0.5,
+            }}
+          >
+            <HomeIcon sx={{ color: "#212121" }} />
+          </Box>
+
           <PeopleIcon />
           <WorkIcon />
           <MessageIcon />

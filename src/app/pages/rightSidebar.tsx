@@ -11,11 +11,12 @@ export default function RightSidebar() {
             LinkedIn News
           </Typography>
 
-          <Typography>✔ H-1B approvals jump</Typography>
-          <Typography>✔ Rupee falls to record low</Typography>
-          <Typography>✔ Silver surges globally</Typography>
+          <Typography variant="body2">✔ H-1B approvals jump</Typography>
+          <Typography variant="body2">✔ Rupee falls to record low</Typography>
+          <Typography variant="body2">✔ Silver surges globally</Typography>
+          <Typography variant="body2">✔ Co-working goes mainstream</Typography>
 
-          <Typography mt={2} color="primary">
+          <Typography mt={2} color="primary" variant="body2">
             Show more
           </Typography>
         </CardContent>
@@ -27,9 +28,9 @@ export default function RightSidebar() {
             Jobs for you
           </Typography>
 
-          <Typography>React Developer - India</Typography>
-          <Typography>UI/UX Designer - India</Typography>
-          <Typography>Backend Engineer - India</Typography>
+          <Typography variant="body2">React Developer - India</Typography>
+          <Typography variant="body2">UI/UX Designer - India</Typography>
+          <Typography variant="body2">Backend Engineer - India</Typography>
         </CardContent>
       </Card>
 
